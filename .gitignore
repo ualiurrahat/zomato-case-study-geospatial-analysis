@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ---------------------- Project-specific ----------------------
+# Raw data (too large for GitHub)
+data/raw/*
+!data/raw/.gitkeep
+*.sqlite
+*.db
+
+# Jupyter and environment
+.ipynb_checkpoints/
+.venv/
